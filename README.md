@@ -1,7 +1,7 @@
 # ai_paprion — AI Research Agent
 
 **Fork owner:** Kushal ([@kushal80739](https://github.com/kushal80739)).  
-**Original project and attribution:** [deepak-kn-aiet/ai_paprion](https://github.com/deepak-kn-aiet/ai_paprion) and its contributors.
+
 
 **ai_paprion** is an academic research platform and intelligent literature exploration agent. It automates literature discovery, multi-criteria paper quality scoring, and evidence-grounded research synthesis, providing both an interactive Streamlit graphical dashboard and a FastAPI backend service.
 
